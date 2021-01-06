@@ -14,17 +14,23 @@ Basic punch and kick combo.
 
 Pressing Q once will start the first hit of the combo, pressing Q again in quick succession will perform the second hit, and pressing Q a third and final time will perform the last and strongest hit.
 
+![](https://www.fightersgeneration.com/characters4/terry-ff3-jab.gif) ![](https://www.fightersgeneration.com/characters4/terry-ff3-rev.gif)  ![](https://www.fightersgeneration.com/characters4/terry-ff3-round.gif)
+
 ### W Attack
 
 Low Sweep Kick
 
 Pressing E, the character will perform a low sweep, allowing the character to move under projectiles for a short time and stunning the opponent
 
+![](https://www.fightersgeneration.com/characters3/ryu-crouch-hk.gif)
+
 ### E Attack
 
 Projectile - Hadouken Analog
 
 Slow moving projectile - Can be jumped over or crouched under
+
+![](https://www.fightersgeneration.com/np2/char1/gifs/ryu-redhado.gif)
 
 ### R Attack - Ultimate Move
 
@@ -33,6 +39,8 @@ Uppercut - Shoryuken Analog
 Character performs a high reaching uppercut attack
 
 During the attack, the character is invincible
+
+![](https://www.fightersgeneration.com/characters3/ryu-sf2-shoryuken.gif)
 
 ## Move cancelling system
 
