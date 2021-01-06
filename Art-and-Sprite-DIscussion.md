@@ -1,5 +1,5 @@
 Rough BaseMan concept:
 
-![](https://imgur.com/a/QCAXNEQ)
+https://imgur.com/a/QCAXNEQ
 
-Feel free to put any comments/critiques below :)
+Feel free to add any comments/critiques below :)
