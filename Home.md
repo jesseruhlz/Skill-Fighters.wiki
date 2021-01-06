@@ -51,3 +51,7 @@ Not all moves will be able to be cancelled into other moves
 ## Meter
 
 As meter builds, It will reach different levels. The player is able to spend one level of meter to upgrade any of their attacks to make them more powerful and skip their cooldown almost entirely. The Ultimate ability is an exception, as it will take 3 levels of meter to upgrade.
+
+Rough BaseMan concept:
+![](https://imgur.com/a/QCAXNEQ)
+Feel free to put any comments/critiques below :)
