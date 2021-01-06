@@ -4,3 +4,9 @@ https://imgur.com/a/QCAXNEQ
 (it's a little small, so you might need to zoom in)
 
 Feel free to add any comments/critiques below :)
+
+_Note from Steven_
+
+_Hey, I really like the idea! Just make sure that you have a clear image in mind for how the character would perform each of the attacks. I'm not sure how a baseball bat man would do a low sweep or an uppercut but that just might be my visualization game being weak._
+
+_Other then that, I really like that idea and direction_
