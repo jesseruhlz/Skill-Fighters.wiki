@@ -12,5 +12,6 @@ _Hey, I really like the idea! Just make sure that you have a clear image in mind
 _Other then that, I really like that idea and direction_
 
 1/10/21
-BaseMan and Nun-Chuck&Charles Poses v1
+BaseMan and Nun-Chuck&Charles Poses v1 
+
 https://imgur.com/a/gYjvyBF
