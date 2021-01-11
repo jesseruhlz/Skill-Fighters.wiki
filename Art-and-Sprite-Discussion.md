@@ -15,3 +15,9 @@ _Other then that, I really like that idea and direction_
 BaseMan and Nun-Chuck&Charles Poses v1 
 
 https://imgur.com/a/gYjvyBF
+
+Pixel Art Version of Neutral Stance:
+
+https://imgur.com/a/eBuWCBp
+
+
