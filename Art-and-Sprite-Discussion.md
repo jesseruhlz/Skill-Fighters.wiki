@@ -24,3 +24,7 @@ Pixel Art Version of Q Attack1:
 
 https://imgur.com/a/QRIl9sr
 
+Pixel Art Version of Q Attack2:
+
+https://imgur.com/a/eMGUiUo
+
