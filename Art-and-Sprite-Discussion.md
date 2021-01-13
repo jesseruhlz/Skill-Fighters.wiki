@@ -20,4 +20,7 @@ Pixel Art Version of Neutral Stance:
 
 https://imgur.com/a/eBuWCBp
 
+Pixel Art Version of Q Attack1:
+
+https://imgur.com/a/QRIl9sr
 
