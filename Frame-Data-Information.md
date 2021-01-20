@@ -14,3 +14,7 @@ The lag for starting a jump is called jumpsquat, and the lag for landing after a
 * Dash lag - 0 frames prelag
 * Dash end lag - 8 frames postlag
 
+## Attacks
+
+Each attack should spawn in a hitbox. As they currently are, each player is represented as a square in-game, and attacks are triggered
+
