@@ -28,6 +28,10 @@ Pixel Art Version of Q Attack2:
 
 https://imgur.com/a/eMGUiUo
 
+Pixel R Attack Animation:
+
+https://imgur.com/Nn1zXiv
+
 Mountain Background Draft:
 
 https://imgur.com/a/oQkwjHn
