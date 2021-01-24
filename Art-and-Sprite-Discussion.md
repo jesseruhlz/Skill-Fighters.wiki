@@ -32,6 +32,15 @@ Pixel R Attack Animation:
 
 https://imgur.com/Nn1zXiv
 
+Pixel HitStun Pose:
+https://imgur.com/a/y3utt1E
+
+Pixel Dead Pose:
+https://imgur.com/a/soeT3xb
+
+Pixel FlameBall (optional Hadouken art):
+https://imgur.com/a/L3NiZDk
+
 Mountain Background Draft:
 
 https://imgur.com/a/oQkwjHn
