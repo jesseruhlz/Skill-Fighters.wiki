@@ -28,21 +28,44 @@ Pixel Art Version of Q Attack2:
 
 https://imgur.com/a/eMGUiUo
 
-Pixel R Attack Animation:
+
+1/25/21
+
+Final Neutral Stance (Alpha):
+
+https://imgur.com/a/FVLPzNZ
+
+Final Q Attack1 (Alpha):
+
+https://imgur.com/a/qButcab
+
+Final Q Attack2 (Alpha):
+
+https://imgur.com/a/0rkfne1
+
+Pixel R Attack Animation (Alpha):
 
 https://imgur.com/Nn1zXiv
 
-Pixel HitStun Pose:
+Pixel HitStun Pose (Alpha):
 
 https://imgur.com/a/y3utt1E
 
-Pixel Dead Pose:
+Pixel Dead Pose (Alpha):
 
 https://imgur.com/a/soeT3xb
 
-Pixel FlameBall (optional Hadouken art):
+Pixel FlameBall (optional Hadouken art) (Alpha):
 
 https://imgur.com/a/L3NiZDk
+
+
+
+BatManInverses
+
+Inverse Neutral Stance (Alpha):
+
+https://imgur.com/a/KuSpRgx
 
 Mountain Background Draft:
 
