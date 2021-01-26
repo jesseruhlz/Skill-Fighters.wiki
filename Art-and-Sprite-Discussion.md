@@ -59,13 +59,42 @@ Pixel FlameBall (optional Hadouken art) (Alpha):
 
 https://imgur.com/a/L3NiZDk
 
+-
 
+BatMan_BlueVersion
 
-BatManInverses
+-
 
-Inverse Neutral Stance (Alpha):
+Blue Neutral Stance (Alpha):
 
-https://imgur.com/a/KuSpRgx
+https://imgur.com/a/745d3fY
+
+Blue QAttack1 (Alpha):
+
+https://imgur.com/a/hUuMvZC
+
+Blue QAttack2 (Alpha):
+
+https://imgur.com/a/OdpSnuX
+
+Blue RAttack Sequence Folder (Alpha):
+
+https://drive.google.com/drive/folders/1U6xIdIRxZlquN6HrmG0RpTMj8sXgc-HE?usp=sharing
+
+Blue HitStun Pose (Alpha):
+
+https://imgur.com/a/QiuvA5G
+
+Blue Dead Pose (Alpha):
+
+https://imgur.com/a/KrVZ7YH
+
+Blue FlameBall (2nd optional Hadouken art) (Alpha):
+
+https://imgur.com/a/Osi0jY2
+
+-
+-
 
 Mountain Background Draft:
 
