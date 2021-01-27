@@ -61,9 +61,8 @@ https://imgur.com/a/L3NiZDk
 
 -
 
-BatMan_BlueVersion
+BatMan_BlueVersion-
 
--
 
 Blue Neutral Stance (Alpha):
 
@@ -94,9 +93,10 @@ Blue FlameBall (2nd optional Hadouken art) (Alpha):
 https://imgur.com/a/Osi0jY2
 
 -
--
 
 Mountain Background Draft:
 
 https://imgur.com/a/oQkwjHn
-
+-
+Game Logo v1
+https://imgur.com/a/NPajOpZ
