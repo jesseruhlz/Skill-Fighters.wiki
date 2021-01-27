@@ -97,6 +97,10 @@ https://imgur.com/a/Osi0jY2
 Mountain Background Draft:
 
 https://imgur.com/a/oQkwjHn
+
+Final Background:
+
+https://imgur.com/a/GUAtSIf
 -
 Game Logo v1
 https://imgur.com/a/NPajOpZ
